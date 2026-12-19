@@ -6,120 +6,133 @@ Meu nome é Isabelle, tenho 18 anos, concluí o ensino médio com o técnico em 
 
 **`Instituições de ensino`**
 
-<img 
-    align = "left"
-    alt = "HTML"
-    title = "HTML"
-    width = "55px"
-    style = "padding-right: 10px;"
-    src="https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2022/08/etec-identidade.jpg" 
-/>
-<img 
-    align = "left"
-    alt = "HTML"
-    title = "HTML"
-    width = "35x"
-    style = "padding-right: 10px;"
-    src="https://cdn.tecconcursos.com.br/figuras/7f5b5792-6f8a-4419-9c9a-c5c05c065539" 
-/>
-<br>
-<br>
-<div>
-<a href="https://www.instagram.com/dev_avs/" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-<a href="https://www.linkedin.com/in/isabelle-avelino-dos-santos-5523622a9" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
-<a href="https://isaavs.itch.io/" target="_blank"><img src="https://img.shields.io/badge/Itch.io-%23FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white" target="_blank"></a>
-<a href="https://www.behance.net/isaavs04" target="_blank"><img src="https://img.shields.io/badge/Behance-%231769FF?style=for-the-badge&logo=behance&logoColor=white" target="_blank"></a>
+<p>
+  <img
+    align="left"
+    alt="ETEC de Peruíbe"
+    title="ETEC de Peruíbe"
+    width="55px"
+    style="padding-right: 10px;"
+    src="https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2022/08/etec-identidade.jpg"
+  />
+  <img
+    align="left"
+    alt="IFSP"
+    title="IFSP"
+    width="35px"
+    style="padding-right: 10px;"
+    src="https://cdn.tecconcursos.com.br/figuras/7f5b5792-6f8a-4419-9c9a-c5c05c065539"
+  />
+</p>
+<br clear="left" />
+
+<div align="center">
+  <a href="https://www.instagram.com/dev_avs/" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <a href="https://www.linkedin.com/in/isabelle-avelino-dos-santos-5523622a9" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://isaavs.itch.io/" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/Itch.io-%23FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white" alt="Itch.io" />
+  </a>
+  <a href="https://www.behance.net/isaavs04" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/Behance-%231769FF?style=for-the-badge&logo=behance&logoColor=white" alt="Behance" />
+  </a>
 </div>
 
 ---
 
 ### ✶ Linguagens e Tecnologias
 
-<img 
-    align = "left"
-    alt = "HTML"
-    title = "HTML"
-    width = "30px"
-    style = "padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
-/>
-
-
-<img 
-    align = "left"
-    alt = "HTML"
-    title = "HTML"
-    width = "30px"
-    style = "padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
-/>
-          
-<img
-    align = "left"
-    alt = "HTML"
-    title = "HTML"
-    width = "30px"
-    style = "padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" 
-/>
-
-
- <img 
-    align = "left"
-    alt = "HTML"
-    title = "HTML"
-    width = "30px"
-    style = "padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-plain.svg" 
-/>
-
-<img 
-     align = "left"
-    alt = "HTML"
-    title = "HTML"
-    width = "30px"
-    style = "padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
-/>
-          
-<img 
-     align = "left"
-    alt = "HTML"
-    title = "HTML"
-    width = "30px"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" 
-/>
-
-<img 
-     align = "left"
-    alt = "HTML"
-    title = "HTML"
-    width = "30px"
+<p>
+  <img
+    align="left"
+    alt="HTML5"
+    title="HTML5"
+    width="30px"
+    style="padding-right: 10px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg"
+  />
+  <img
+    align="left"
+    alt="CSS3"
+    title="CSS3"
+    width="30px"
+    style="padding-right: 10px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg"
+  />
+  <img
+    align="left"
+    alt="C#"
+    title="C#"
+    width="30px"
+    style="padding-right: 10px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg"
+  />
+  <img
+    align="left"
+    alt="JavaScript"
+    title="JavaScript"
+    width="30px"
+    style="padding-right: 10px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-plain.svg"
+  />
+  <img
+    align="left"
+    alt="Git"
+    title="Git"
+    width="30px"
+    style="padding-right: 10px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg"
+  />
+  <img
+    align="left"
+    alt="GitHub"
+    title="GitHub"
+    width="30px"
+    style="padding-right: 10px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg"
+  />
+  <img
+    align="left"
+    alt="Linux"
+    title="Linux"
+    width="30px"
+    style="padding-right: 10px;"
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg"
-/>
-<img
-    align = "left"
-    alt = "SQL"
-    title = "SQL"
-    width = "30px"
-    style = "padding-right: 10px;"
-    src= "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" 
-/>
-
-<br> 
-<br>
+  />
+  <img
+    align="left"
+    alt="MySQL"
+    title="MySQL"
+    width="30px"
+    style="padding-right: 10px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg"
+  />
+</p>
+<br clear="left" />
 
 ---
 
 ### ✶ Estatísticas e Linguagens
 
 <p align="center">
-  <img height="180em" src="https://github-stats-extended.vercel.app/api?username=Isaavs04&show_icons=true&include_all_commits=true&count_private=true&theme=midnight-purple" />
-  <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs?username=Isaavs04&hide_title=true&langs_count=5&theme=midnight-purple" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=Isaavs04&show_icons=true&include_all_commits=true&count_private=true&theme=midnight-purple" />
+    <img height="180em" src="https://github-stats-extended.vercel.app/api?username=Isaavs04&show_icons=true&include_all_commits=true&count_private=true&theme=default" alt="GitHub Stats" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs?username=Isaavs04&hide_title=true&langs_count=5&theme=midnight-purple" />
+    <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs?username=Isaavs04&hide_title=true&langs_count=5&theme=default" alt="Top Languages" />
+  </picture>
 </p>
 
 ---
 
-<img src="https://raw.githubusercontent.com/Isaavs04/Isaavs04/output/github-contribution-grid-snake-dark.svg" alt="Snake Animation" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Isaavs04/Isaavs04/output/github-contribution-grid-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/Isaavs04/Isaavs04/output/github-contribution-grid-snake.svg" alt="Snake Animation" />
+</picture>
 
 . ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁.. ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁.. ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁.. ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁.. ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁.. ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁.. ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁.. ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁. ⟡ ݁ . ⊹ ₊ ݁.⟡ ݁ . ⊹
