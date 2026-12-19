@@ -1,5 +1,4 @@
-<img src="./assets/chuva-de-estrela.svg" width="100%" alt="Chuva de estrelas" />
-
+<img src="./chuva-de-estrela.svg" width="100%" alt="Chuva de estrelas" />
 <div align="center">
 
 # 𖤐⭒๋࣭⭑ Isabelle Avelino dos Santos ⋆⭒˚.⋆
