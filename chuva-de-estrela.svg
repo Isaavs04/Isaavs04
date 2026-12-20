@@ -1,12 +1,12 @@
 <svg viewBox="0 0 800 50" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <polygon id="estrela" points="3.33,0.33 4.12,2.25 6.19,2.41 4.60,3.75 5.09,5.76 3.33,4.67 1.57,5.76 2.07,3.75 0.48,2.41 2.55,2.25"></polygon>
+    <polygon id="estrela" points="6.67,0.67 8.24,4.51 12.37,4.83 9.20,7.49 10.19,11.52 6.67,9.33 3.15,11.52 4.13,7.49 0.96,4.83 5.09,4.51"></polygon>
   </defs>
 
   <style>
     @keyframes starRain {
       0% {
-        transform: translateY(-12px);
+        transform: translateY(-20px);
         opacity: 0;
       }
       10% {
@@ -16,7 +16,7 @@
         opacity: 1;
       }
       100% {
-        transform: translateY(62px);
+        transform: translateY(70px);
         opacity: 0;
       }
     }
