@@ -111,6 +111,53 @@ Meu nome é Isabelle, tenho 18 anos, concluí o ensino médio com o técnico em 
 <br clear="left" />
 
 ---
+### ✶ Softwares
+
+<p>
+  <img
+    align="left"
+    alt="Blender"
+    title="Blender"
+    width="30px"
+    style="padding-right: 10px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/blender/blender-original.svg"          
+  />
+  <img
+    align="left"
+    alt="Figma"
+    title="Figma"
+    width="30px"
+    style="padding-right: 10px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg"           
+  />
+  <img
+    align="left"
+    alt="Krita"
+    title="Krita"
+    width="30px"
+    style="padding-right: 10px;"
+    src="https://github.com/user-attachments/assets/d5d69ae9-b729-4a13-8047-7cb3579ff6bb"           
+  />
+<img
+    align="left"
+    alt="Godot"
+    title="Godot"
+    width="30px"
+    style="padding-right: 10px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/godot/godot-original.svg"                      
+  />
+  <img
+    align="left"
+    alt="Notion"
+    title="Notion"
+    width="30px"
+    style="padding-right: 10px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/notion/notion-original.svg"                                
+  />
+<br>
+  
+---
+
 
 ### ✶ Estatísticas e Linguagens
 
