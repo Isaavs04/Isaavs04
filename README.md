@@ -9,26 +9,6 @@
 
 Meu nome é Isabelle, tenho 18 anos, concluí o ensino médio com o técnico em Programação de Jogos Digitais na ETEC de Peruíbe, atualmente curso Tecnologia em Análise e Desenvolvimento de Sistemas no Instituto Federal de São Paulo(IFSP). Estou treinando desenvolvimento avidamente, realizando diversos projetos, de softwares a jogos, costumo postar meus jogos no meu site do "[Itch.io](https://isaavs.itch.io/)" 
 
-**`Instituições de ensino`**
-
-<p>
-  <img
-    align="left"
-    alt="ETEC de Peruíbe"
-    title="ETEC de Peruíbe"
-    width="55px"
-    style="padding-right: 10px;"
-    src="https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2022/08/etec-identidade.jpg"
-  />
-  <img
-    align="left"
-    alt="IFSP"
-    title="IFSP"
-    width="35px"
-    style="padding-right: 10px;"
-    src="https://cdn.tecconcursos.com.br/figuras/7f5b5792-6f8a-4419-9c9a-c5c05c065539"
-  />
-</p>
 <br clear="left" />
 
 <div align="center">
